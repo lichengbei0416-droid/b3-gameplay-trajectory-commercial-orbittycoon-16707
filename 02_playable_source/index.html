@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit Tycoon 轨道商会 · Trajectory Anchor</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div>
+        <span class="tag">B3 商业化游玩轨迹锚点 · v1.0.0</span>
+        <h1>Orbit Tycoon 轨道商会</h1>
+      </div>
+      <div class="stats">
+        <div><span>对局</span><strong id="hud-run">run_01</strong></div>
+        <div><span>得分</span><strong id="hud-score">0</strong></div>
+        <div><span>信用点</span><strong id="hud-credits">160</strong></div>
+        <div><span>合金</span><strong id="hud-alloy">2</strong></div>
+        <div><span>合同</span><strong id="hud-contracts">0/11</strong></div>
+        <div><span>状态</span><strong id="hud-status">playing</strong></div>
+      </div>
+    </header>
+    <main class="main">
+      <aside class="side">
+        <label for="run-select">商业化场景对局（10 局）</label>
+        <select id="run-select"></select>
+        <div class="btns">
+          <button id="btn-cycle" class="primary">推进生产周期</button>
+          <button id="btn-contract">交付轨道合同</button>
+          <button id="btn-voucher">商店加速券 (-80C +6合金)</button>
+          <button id="btn-rush">激活限时冲刺 x2</button>
+        </div>
+        <div id="info" class="info">支持手动交互与 window.__ORBIT__ 确定性零误差重放。</div>
+      </aside>
+      <section class="canvas-box">
+        <canvas id="stage" width="640" height="400"></canvas>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
