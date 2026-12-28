@@ -1,0 +1,64 @@
+{"run_id": "run_06", "step_index": 1, "frame_index": 6, "timestamp_ms": 200, "input_event": {"type": "build_module", "slot": 0, "kind": "mine"}}
+{"run_id": "run_06", "step_index": 2, "frame_index": 12, "timestamp_ms": 400, "input_event": {"type": "build_module", "slot": 1, "kind": "solar"}}
+{"run_id": "run_06", "step_index": 3, "frame_index": 18, "timestamp_ms": 600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 4, "frame_index": 24, "timestamp_ms": 800, "input_event": {"type": "build_module", "slot": 99, "kind": "mine"}}
+{"run_id": "run_06", "step_index": 5, "frame_index": 30, "timestamp_ms": 1000, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 6, "frame_index": 36, "timestamp_ms": 1200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 7, "frame_index": 42, "timestamp_ms": 1400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 8, "frame_index": 48, "timestamp_ms": 1600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 9, "frame_index": 54, "timestamp_ms": 1800, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 10, "frame_index": 60, "timestamp_ms": 2000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 11, "frame_index": 66, "timestamp_ms": 2200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 12, "frame_index": 72, "timestamp_ms": 2400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 13, "frame_index": 78, "timestamp_ms": 2600, "input_event": {"type": "build_module", "slot": 0, "kind": "solar"}}
+{"run_id": "run_06", "step_index": 14, "frame_index": 84, "timestamp_ms": 2800, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 15, "frame_index": 90, "timestamp_ms": 3000, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 16, "frame_index": 96, "timestamp_ms": 3200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 17, "frame_index": 102, "timestamp_ms": 3400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 18, "frame_index": 108, "timestamp_ms": 3600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 19, "frame_index": 114, "timestamp_ms": 3800, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 20, "frame_index": 120, "timestamp_ms": 4000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 21, "frame_index": 126, "timestamp_ms": 4200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 22, "frame_index": 132, "timestamp_ms": 4400, "input_event": {"type": "build_module", "slot": 99, "kind": "mine"}}
+{"run_id": "run_06", "step_index": 23, "frame_index": 138, "timestamp_ms": 4600, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 24, "frame_index": 144, "timestamp_ms": 4800, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 25, "frame_index": 150, "timestamp_ms": 5000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 26, "frame_index": 156, "timestamp_ms": 5200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 27, "frame_index": 162, "timestamp_ms": 5400, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 28, "frame_index": 168, "timestamp_ms": 5600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 29, "frame_index": 174, "timestamp_ms": 5800, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 30, "frame_index": 180, "timestamp_ms": 6000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 31, "frame_index": 186, "timestamp_ms": 6200, "input_event": {"type": "build_module", "slot": 0, "kind": "solar"}}
+{"run_id": "run_06", "step_index": 32, "frame_index": 192, "timestamp_ms": 6400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 33, "frame_index": 198, "timestamp_ms": 6600, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 34, "frame_index": 204, "timestamp_ms": 6800, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 35, "frame_index": 210, "timestamp_ms": 7000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 36, "frame_index": 216, "timestamp_ms": 7200, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 37, "frame_index": 222, "timestamp_ms": 7400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 38, "frame_index": 228, "timestamp_ms": 7600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 39, "frame_index": 234, "timestamp_ms": 7800, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 40, "frame_index": 240, "timestamp_ms": 8000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 41, "frame_index": 246, "timestamp_ms": 8200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 42, "frame_index": 252, "timestamp_ms": 8400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 43, "frame_index": 258, "timestamp_ms": 8600, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 44, "frame_index": 264, "timestamp_ms": 8800, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 45, "frame_index": 270, "timestamp_ms": 9000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 46, "frame_index": 276, "timestamp_ms": 9200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 47, "frame_index": 282, "timestamp_ms": 9400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 48, "frame_index": 288, "timestamp_ms": 9600, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 49, "frame_index": 294, "timestamp_ms": 9800, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 50, "frame_index": 300, "timestamp_ms": 10000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 51, "frame_index": 306, "timestamp_ms": 10200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 52, "frame_index": 312, "timestamp_ms": 10400, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 53, "frame_index": 318, "timestamp_ms": 10600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 54, "frame_index": 324, "timestamp_ms": 10800, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 55, "frame_index": 330, "timestamp_ms": 11000, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 56, "frame_index": 336, "timestamp_ms": 11200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 57, "frame_index": 342, "timestamp_ms": 11400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 58, "frame_index": 348, "timestamp_ms": 11600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 59, "frame_index": 354, "timestamp_ms": 11800, "input_event": {"type": "fulfill_contract"}}
+{"run_id": "run_06", "step_index": 60, "frame_index": 360, "timestamp_ms": 12000, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 61, "frame_index": 366, "timestamp_ms": 12200, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 62, "frame_index": 372, "timestamp_ms": 12400, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 63, "frame_index": 378, "timestamp_ms": 12600, "input_event": {"type": "advance_cycle"}}
+{"run_id": "run_06", "step_index": 64, "frame_index": 384, "timestamp_ms": 12800, "input_event": {"type": "fulfill_contract"}}
