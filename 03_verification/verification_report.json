@@ -1,0 +1,149 @@
+{
+  "verified_at_utc": "2026-12-28T11:52:07.324Z",
+  "node_version": "v26.13.1",
+  "platform": "win32-x64",
+  "pack_root": "b3-gameplay-trajectory-commercial-orbittycoon-16707",
+  "checks": {
+    "schema": {
+      "passed": true,
+      "missing_files": 0,
+      "runs": 10,
+      "aligned_events": 530,
+      "errors": []
+    },
+    "align": {
+      "passed": true,
+      "runs_passed": "10/10",
+      "total_events": 530,
+      "exact_replay_matches": "530/530",
+      "runs": [
+        {
+          "run_id": "run_01",
+          "events": 60,
+          "monotonic_ts": true,
+          "frame_hit": "60/60",
+          "replay_match": "60/60",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 11915,
+          "mp4_bytes": 106744,
+          "passed": true
+        },
+        {
+          "run_id": "run_02",
+          "events": 54,
+          "monotonic_ts": true,
+          "frame_hit": "54/54",
+          "replay_match": "54/54",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 15065,
+          "mp4_bytes": 108396,
+          "passed": true
+        },
+        {
+          "run_id": "run_03",
+          "events": 13,
+          "monotonic_ts": true,
+          "frame_hit": "13/13",
+          "replay_match": "13/13",
+          "score_err": 0,
+          "final_status": "defeat",
+          "final_score": 0,
+          "mp4_bytes": 25990,
+          "passed": true
+        },
+        {
+          "run_id": "run_04",
+          "events": 56,
+          "monotonic_ts": true,
+          "frame_hit": "56/56",
+          "replay_match": "56/56",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 11915,
+          "mp4_bytes": 104135,
+          "passed": true
+        },
+        {
+          "run_id": "run_05",
+          "events": 60,
+          "monotonic_ts": true,
+          "frame_hit": "60/60",
+          "replay_match": "60/60",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 13665,
+          "mp4_bytes": 108362,
+          "passed": true
+        },
+        {
+          "run_id": "run_06",
+          "events": 64,
+          "monotonic_ts": true,
+          "frame_hit": "64/64",
+          "replay_match": "64/64",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 11915,
+          "mp4_bytes": 109350,
+          "passed": true
+        },
+        {
+          "run_id": "run_07",
+          "events": 60,
+          "monotonic_ts": true,
+          "frame_hit": "60/60",
+          "replay_match": "60/60",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 11915,
+          "mp4_bytes": 105518,
+          "passed": true
+        },
+        {
+          "run_id": "run_08",
+          "events": 48,
+          "monotonic_ts": true,
+          "frame_hit": "48/48",
+          "replay_match": "48/48",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 20225,
+          "mp4_bytes": 102871,
+          "passed": true
+        },
+        {
+          "run_id": "run_09",
+          "events": 55,
+          "monotonic_ts": true,
+          "frame_hit": "55/55",
+          "replay_match": "55/55",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 15105,
+          "mp4_bytes": 110237,
+          "passed": true
+        },
+        {
+          "run_id": "run_10",
+          "events": 60,
+          "monotonic_ts": true,
+          "frame_hit": "60/60",
+          "replay_match": "60/60",
+          "score_err": 0,
+          "final_status": "victory",
+          "final_score": 13665,
+          "mp4_bytes": 106578,
+          "passed": true
+        }
+      ]
+    },
+    "compliance": {
+      "passed": true,
+      "external_urls": 0,
+      "pii_matches": 0
+    }
+  },
+  "overall_passed": true
+}
